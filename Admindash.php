@@ -138,7 +138,7 @@ echo '<table class="table table-bordered table-dark table-striped m-10">
     <th scope="col">TIME</th>
     <th scope="col">EMAIL</th>
     <th scope="col">PHONE</th>
-    <th scope="col">LAWYER ID</th>
+    <th scope="col">LAWYER ID#</th>
   </tr>
 </thead>
 <tbody>';
